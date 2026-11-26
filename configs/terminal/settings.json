@@ -1,0 +1,220 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": 
+    [
+        {
+            "command": 
+            {
+                "action": "adjustOpacity",
+                "opacity": 5,
+                "relative": true
+            },
+            "id": "User.adjustOpacity.314FE86D"
+        },
+        {
+            "command": 
+            {
+                "action": "adjustOpacity",
+                "opacity": -5,
+                "relative": true
+            },
+            "id": "User.adjustOpacity.AA1F04ED"
+        },
+        {
+            "command": 
+            {
+                "action": "adjustOpacity",
+                "opacity": 100,
+                "relative": false
+            },
+            "id": "User.adjustOpacity.A7506725"
+        },
+        {
+            "command": 
+            {
+                "action": "adjustOpacity",
+                "opacity": 85,
+                "relative": false
+            },
+            "id": "User.adjustOpacity.89FF88B5"
+        }
+    ],
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "keybindings": 
+    [
+        {
+            "id": "User.adjustOpacity.314FE86D",
+            "keys": "ctrl+alt+up"
+        },
+        {
+            "id": "User.adjustOpacity.89FF88B5",
+            "keys": "ctrl+alt+9"
+        },
+        {
+            "id": "User.adjustOpacity.314FE86D",
+            "keys": "ctrl+alt+]"
+        },
+        {
+            "id": "User.adjustOpacity.AA1F04ED",
+            "keys": "ctrl+alt+down"
+        },
+        {
+            "id": "User.adjustOpacity.AA1F04ED",
+            "keys": "ctrl+alt+["
+        },
+        {
+            "id": "User.adjustOpacity.A7506725",
+            "keys": "ctrl+alt+0"
+        },
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "Terminal.FindText",
+            "keys": "ctrl+shift+f"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
+        }
+    ],
+    "newTabMenu": 
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles": 
+    {
+        "defaults": 
+        {
+            "colorScheme": "Ros\u00e9 Pine Moon",
+            "font": 
+            {
+                "face": "Hack Nerd Font",
+                "size": 11.5
+            },
+            "opacity": 85,
+            "startingDirectory": "%USERPROFILE%",
+            "useAcrylic": true
+        },
+        "list": 
+        [
+            {
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            },
+            {
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "name": "PowerShell",
+                "source": "Windows.Terminal.PowershellCore",
+                "startingDirectory": "%USERPROFILE%"
+            },
+            {
+                "guid": "{c1d624b0-248f-5eb0-a58e-148b034e4ad1}",
+                "hidden": false,
+                "name": "Ubuntu",
+                "source": "Microsoft.WSL"
+            },
+            {
+                "colorScheme": "Ros\u00e9 Pine Moon",
+                "commandline": "herdr.exe",
+                "font": 
+                {
+                    "face": "Cascadia Code",
+                    "size": 11
+                },
+                "guid": "{e8b4e7c3-7b3f-4e6a-8b1a-5c2d9e1f0a1b}",
+                "hidden": false,
+                "name": "Herdr (Agent Multiplexer)",
+                "startingDirectory": "%USERPROFILE%"
+            },
+            {
+                "guid": "{340cd755-a2a9-520a-af37-e8cfd045cbdc}",
+                "hidden": false,
+                "name": "Developer Command Prompt for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{f69c616c-8fa7-5243-a6b8-b487d4953d6a}",
+                "hidden": false,
+                "name": "Developer PowerShell for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            }
+        ]
+    },
+    "schemes": 
+    [
+        {
+            "background": "#232136",
+            "black": "#393552",
+            "blue": "#56949F",
+            "brightBlack": "#6E6A86",
+            "brightBlue": "#56949F",
+            "brightCyan": "#EA9A97",
+            "brightGreen": "#3E8FB0",
+            "brightPurple": "#C4A7E7",
+            "brightRed": "#EB6F92",
+            "brightWhite": "#E0DEF4",
+            "brightYellow": "#F6C177",
+            "cursorColor": "#E0DEF4",
+            "cyan": "#EA9A97",
+            "foreground": "#E0DEF4",
+            "green": "#3E8FB0",
+            "name": "Ros\u00c3\u00a9 Pine Moon",
+            "purple": "#C4A7E7",
+            "red": "#EB6F92",
+            "selectionBackground": "#2A283E",
+            "white": "#E0DEF4",
+            "yellow": "#F6C177"
+        },
+        {
+            "background": "#232136",
+            "black": "#393552",
+            "blue": "#56949F",
+            "brightBlack": "#6E6A86",
+            "brightBlue": "#56949F",
+            "brightCyan": "#EA9A97",
+            "brightGreen": "#3E8FB0",
+            "brightPurple": "#C4A7E7",
+            "brightRed": "#EB6F92",
+            "brightWhite": "#E0DEF4",
+            "brightYellow": "#F6C177",
+            "cursorColor": "#EA9A97",
+            "cyan": "#EA9A97",
+            "foreground": "#E0DEF4",
+            "green": "#3E8FB0",
+            "name": "Ros\u00e9 Pine Moon",
+            "purple": "#C4A7E7",
+            "red": "#EB6F92",
+            "selectionBackground": "#44415A",
+            "white": "#E0DEF4",
+            "yellow": "#F6C177"
+        }
+    ],
+    "theme": "dark",
+    "themes": [],
+    "useAcrylicInTabRow": true
+}
