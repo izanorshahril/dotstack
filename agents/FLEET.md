@@ -17,6 +17,14 @@ Reviewed 2026-11-13.
 | Exploration | Haiku 5.5 medium, high at most; Sonnet 5.5 medium past that | File search, log reading, summaries |
 | Research | Gemini 4 Hydrogen high; GPT 6 Luna xhigh (Codex id `gpt-6-luna`) | Web research and large-context reading (Hydrogen has 1M context) |
 
+## Media generation
+
+| Media | Route |
+| --- | --- |
+| Image | Ask Codex (GPT) or Agy (Gemini) to generate it with its built-in image tool; no API key needed. Agy saves into its own folder, so ask it to copy the file into the project. |
+
+Video and audio have no route here; build them with code (HTML and motion rendered to video, synthesized audio) through a skill.
+
 ## Rules
 
 - A skill that names its own models, such as the council skills, overrides this file.
