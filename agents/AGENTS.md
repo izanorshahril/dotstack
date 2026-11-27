@@ -9,7 +9,7 @@
 - Use the project's runner and lockfile: Python via `uv run`, JS/TS via its existing package manager (Bun for new projects), Rust via `cargo`. Avoid ad-hoc commands that fetch tools remotely.
 - Exact-pin new dependencies and tools; install with `--ignore-scripts` unless the lifecycle scripts are reviewed and needed.
 - Reproduce a reported bug before fixing it.
-- Before delegating to a subagent, session or other harness, pick its model and effort from `%APPDATA%\agents\FLEET.md` and name both in the brief.
+- Before delegating to a subagent, session or other harness, pick its model and effort from `%APPDATA%\agents\FLEET.md`, unless a skill names its own, and name both in the brief.
 
 ## Safety
 

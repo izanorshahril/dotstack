@@ -1,6 +1,6 @@
 ---
 name: high-council
-description: Costly. Convenes three strong models from three providers for review or advice in rounds. Use only when the user invokes it, says "council" or "high council", or explicitly asks for a multi-model, cross-provider or round-robin review or advice. Never use it on your own initiative or for a plain review, a second opinion or a check before finishing.
+description: Costly. Convenes three strong models from three providers for review or advice in rounds. Use only when the user names it ("high council" or "high-council"); a bare "council" may mean another skill, so ask which. Never use it on your own initiative or for a plain review, a second opinion or a check before finishing.
 ---
 
 # High council
@@ -16,9 +16,9 @@ You are the lead: you brief the seats, check their findings against the source, 
 | OpenAI | GPT Sol |
 | Google | Gemini Neon |
 
-Seats named by the user, or in the project's or user's agent instructions, replace these.
+Only seats the user names in the request replace these; model lists elsewhere, such as a fleet or role file, do not.
 Use the latest version of each default the harness offers.
-If a seat's model is unavailable or out of quota, use that provider's next strongest model; if a provider is unreachable, run without it.
+If a seat's model is unavailable or out of quota, use another version of the same model line (for example a newer or older GPT Sol), never a model from a higher or lower line; if none is available, or the provider is unreachable, run without that seat.
 Report every substitution or missing seat.
 
 ## Prepare
@@ -45,8 +45,9 @@ Report every substitution or missing seat.
 ## Rounds (reviews only)
 
 - A round is one fresh pass by every seat. Fixes you agree with lead to a new round; never rerun a round without a change.
-- A round passes when its **lowest** score reaches the target (9 unless the user sets one).
+- A round passes when any seat's score reaches the target (7 unless the user sets one); then report instead of starting another round.
 - Stop after 3 rounds unless the user sets another limit, then ask: keep fixing, lower the target, or accept.
+- Stop early, and ask the same, when a round from the second on does not raise the score that decides passing, or when the harness reports low or no remaining usage or credits.
 - Hold the scope: list new ideas outside the original question as follow-ups.
 - Record scores per round in the PR description, or in the final reply when there is no PR:
 
@@ -57,7 +58,7 @@ Rounds: 2
 
 | Seat | Round 1 | Round 2 |
 | --- | --- | --- |
-| Claude Opus | 7/10 | 9/10 |
-| GPT Sol | 8/10 | 10/10 |
-| Gemini Neon | 7/10 | 9/10 |
+| Claude Opus | 5/10 | 6/10 |
+| GPT Sol | 6/10 | 7/10 |
+| Gemini Neon | 5/10 | 6/10 |
 ```

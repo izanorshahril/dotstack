@@ -19,7 +19,7 @@ One instruction file serves every harness.
 | File | Role |
 | --- | --- |
 | [`AGENTS.md`](agents/AGENTS.md) | Preferences a model cannot infer: work style, safety, lessons, output, Git and docs |
-| [`FLEET.md`](agents/FLEET.md) | Model and effort per role (lead, worker, review, council, exploration, research), read before delegating |
+| [`FLEET.md`](agents/FLEET.md) | Model and effort per role (lead, worker, review, exploration, research), read before delegating; skills that name their own models override it |
 | [`WINDOWS-TOOLS.md`](agents/WINDOWS-TOOLS.md) | Full reference for the `windows-agent-tools` helper |
 
 Keep `AGENTS.md` short and general; task-specific procedures belong in skills.
@@ -48,6 +48,7 @@ Skills follow the shared `SKILL.md` format, so any harness that reads `~/.agents
 | Skill | Purpose |
 | --- | --- |
 | [`high-council`](skills/high-council/SKILL.md) | Review or advice from three providers' strongest models in scored rounds; runs only when asked |
+| [`xhigh-council`](skills/xhigh-council/SKILL.md) | The costlier tier at xhigh effort with stronger seats; manual invocation only, falls back to `high-council` |
 | [`windows-agent-tools`](skills/windows-agent-tools/SKILL.md) | Tool diagnosis, bounded reads and searches, and skill validation on Windows; carries `agent-tools.ts` |
 | [`last30days-lite`](skills/last30days-lite/SKILL.md) | Runs the upstream last30days research engine without its long playbook |
 | [`refresh-agent-guidance`](skills/refresh-agent-guidance/SKILL.md) | Reviews the global instructions after model or harness upgrades; read by path, not installed |
