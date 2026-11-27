@@ -50,6 +50,8 @@ Skills follow the shared `SKILL.md` format, so any harness that reads `~/.agents
 | [`high-council`](skills/high-council/SKILL.md) | Review or advice from three providers' strongest models in scored rounds; runs only when asked |
 | [`xhigh-council`](skills/xhigh-council/SKILL.md) | The costlier tier at xhigh effort with stronger seats; manual invocation only, falls back to `high-council` |
 | [`windows-agent-tools`](skills/windows-agent-tools/SKILL.md) | Tool diagnosis, bounded reads and searches, and skill validation on Windows; carries `agent-tools.ts` |
+| [`handoff`](skills/handoff/SKILL.md) | Writes a handoff file into the repo, rebuilds state from the last Claude Code, Codex or Antigravity session, or explains what happened in one |
+| [`release`](skills/release/SKILL.md) | Semver bump, tag, build and GitHub release with downloadable assets, as a preview or full release; runs only when asked |
 | [`last30days-lite`](skills/last30days-lite/SKILL.md) | Runs the upstream last30days research engine without its long playbook |
 | [`refresh-agent-guidance`](skills/refresh-agent-guidance/SKILL.md) | Reviews the global instructions after model or harness upgrades; read by path, not installed |
 

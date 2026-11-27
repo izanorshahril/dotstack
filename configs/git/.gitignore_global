@@ -26,6 +26,7 @@ $RECYCLE.BIN/
 .system_generated/
 *.agent.log
 .herdr/
+.agents/handoffs/
 
 # Python / Node local scratch
 __pycache__/

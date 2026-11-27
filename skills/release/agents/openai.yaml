@@ -1,0 +1,5 @@
+interface:
+  display_name: "Release"
+  short_description: "Tag, build and publish a GitHub release"
+policy:
+  allow_implicit_invocation: false
