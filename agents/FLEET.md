@@ -21,7 +21,7 @@ Unassigned: GPT 6.2 Astra and Gemini 4 Carbon (xhigh council only), GPT 6.1 Terr
 - A skill that names its own models overrides this file.
 - Raise effort before changing model; past high, try the next model up at lower effort.
 - Keep edits and judgment on the lead; give cheaper models work whose errors are cheap to spot.
-- Ask explorers and researchers for conclusions with paths and URLs, not dumps.
+- Ask explorers for `path:line  reason` rows only, and researchers for conclusions with URLs, not dumps.
 - Run automatic checks cheap first; re-run only failures higher.
 - Compact before switching a session's model; the prompt cache belongs to the model that wrote it.
 - Re-review when a model ships a successor, a role disappoints, or prices change; change one role at a time and compare on real tasks.

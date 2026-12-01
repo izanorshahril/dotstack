@@ -5,6 +5,7 @@
 - Target the project's OS and deployment; Windows-native is common. Run Windows scripts with `pwsh -NoProfile`.
 - Prefer portable, user-space, per-project, offline-friendly tools over privileged installers or avoidable services; favor maintainability over development speed.
 - Prefer simple, modular, headless tools with non-interactive CLI defaults, explicit exit codes, compact structured output and bounded memory.
+- Bound command output: count or list first (`-l`, `--stat`, `wc -l`), cap with `head`, and write bulky output to a file and read the slice that matters.
 - Prefer stdlib or own code over new dependencies; learn from libraries, don't copy them. Use pinned, maintained libraries for crypto, auth, untrusted-input parsing and time zones.
 - Use the project's runner and lockfile: Python via `uv run`, JS/TS via its existing package manager (Bun for new projects), Rust via `cargo`. Avoid ad-hoc commands that fetch tools remotely.
 - Exact-pin new dependencies and tools; install with `--ignore-scripts` unless the lifecycle scripts are reviewed and needed.
