@@ -1,0 +1,5 @@
+interface:
+  display_name: "XHigh Council"
+  short_description: "Costlier council tier at xhigh effort"
+policy:
+  allow_implicit_invocation: false

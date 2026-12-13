@@ -52,8 +52,12 @@ Skills follow the shared `SKILL.md` format, so any harness that reads `~/.agents
 | [`windows-agent-tools`](skills/windows-agent-tools/SKILL.md) | Tool diagnosis, bounded reads and searches, and skill validation on Windows; carries `agent-tools.ts` |
 | [`handoff`](skills/handoff/SKILL.md) | Writes a handoff file into the repo, rebuilds state from the last Claude Code, Codex or Antigravity session, or explains what happened in one |
 | [`release`](skills/release/SKILL.md) | Semver bump, tag, build and GitHub release with downloadable assets, as a preview or full release; runs only when asked |
-| [`last30days-lite`](skills/last30days-lite/SKILL.md) | Runs the upstream last30days research engine without its long playbook |
-| [`refresh-agent-guidance`](skills/refresh-agent-guidance/SKILL.md) | Reviews the global instructions after model or harness upgrades; read by path, not installed |
+| [`code-review`](skills/code-review/SKILL.md) | Reviews a change for defects, for what it can damage or expose, and against its spec and the repo's rules |
+| [`research`](skills/research/SKILL.md) | Answers a question from primary sources, or reports what people said about a topic recently |
+| [`diagnose`](skills/diagnose/SKILL.md) | Finds the root cause of a bug, failure, hang or slowdown by reproducing it first |
+| [`architecture`](skills/architecture/SKILL.md) | Finds where a codebase's structure makes changes hard, and helps design module boundaries |
+| [`agent-guidance`](skills/agent-guidance/SKILL.md) | Writes, reviews and refreshes `AGENTS.md`, `CLAUDE.md`, `FLEET.md` and skills |
+| [`retro`](skills/retro/SKILL.md) | Turns repeated mistakes from past sessions into checks or clearer guidance; manual invocation only |
 
 Install a skill by copying its folder to `~/.agents/skills/<name>`; a junction from `~/.claude/skills` to that folder lets Claude Code see the same copies.
 Copy again after every change, and keep `agent-tools.ts` with the `windows-agent-tools` skill.
