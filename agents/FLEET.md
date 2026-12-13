@@ -25,3 +25,10 @@ Unassigned: GPT 6.2 Astra and Gemini 4 Carbon (xhigh council only), GPT 6.1 Terr
 - Run automatic checks cheap first; re-run only failures higher.
 - Compact before switching a session's model; the prompt cache belongs to the model that wrote it.
 - Re-review when a model ships a successor, a role disappoints, or prices change; change one role at a time and compare on real tasks.
+
+## Fixing after a review (owner, 2026-12-02)
+
+- The reviewers fix their own findings: Codex with GPT Sol medium, Agy with Gemini Neon medium. The lead briefs them, then checks and commits their work.
+- A finding both raised goes to whichever has no task on hand; split by files, so two fixers never edit the same file.
+- Continue a reviewer's own session when the harness can, with the same effort, to reuse its prompt cache; otherwise start a fresh run.
+- The lead fixes instead when Codex or Agy usage is low and its reset is still far off.
