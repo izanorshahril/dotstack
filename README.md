@@ -54,6 +54,7 @@ Skills follow the shared `SKILL.md` format, so any harness that reads `~/.agents
 | [`release`](skills/release/SKILL.md) | Semver bump, tag, build and GitHub release with downloadable assets, as a preview or full release; runs only when asked |
 | [`code-review`](skills/code-review/SKILL.md) | Reviews a change for defects, for what it can damage or expose, and against its spec and the repo's rules |
 | [`research`](skills/research/SKILL.md) | Answers a question from primary sources, or reports what people said about a topic recently |
+| [`scout`](skills/scout/SKILL.md) | Sends three small models from three providers over the same docs, code, pages or images, then merges and verifies their lists |
 | [`diagnose`](skills/diagnose/SKILL.md) | Finds the root cause of a bug, failure, hang or slowdown by reproducing it first |
 | [`architecture`](skills/architecture/SKILL.md) | Finds where a codebase's structure makes changes hard, and helps design module boundaries |
 | [`agent-guidance`](skills/agent-guidance/SKILL.md) | Writes, reviews and refreshes `AGENTS.md`, `CLAUDE.md`, `FLEET.md` and skills |
