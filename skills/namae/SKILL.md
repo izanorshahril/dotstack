@@ -1,0 +1,109 @@
+---
+name: namae
+description: Find a name for a project, tool, skill or feature. Learns the naming pattern of the user's existing projects, gathers ideas from two other models in one round, checks for conflicts and recommends one name.
+disable-model-invocation: true
+---
+
+# Namae
+
+"Name" in three languages at once: *name* in English, *nama* in Malay, *namae* in Japanese.
+
+Find one good name in a single round: the user should leave with a short list and a clear pick, not more homework.
+Suggest only; rename or create nothing until the user chooses.
+
+If you were launched to suggest names, answer the brief directly and start no other agents.
+
+## 1. Know what is being named
+
+Find out what it does, who uses it, where it will be seen and typed, and whether it is work or personal.
+Read this from the request, the project's README or guidance, and where it lives. Ask only when work or personal is unclear, or the purpose is.
+
+Judge names the user already suggested along with the new ones, fairly.
+
+## 2. Learn the pattern
+
+List the names of the user's existing projects: the sibling folders, a project index if there is one, and their own repositories.
+Keep work and personal names apart, and look for:
+
+- themes, word types, length, and how compounds are built;
+- endings or prefixes that already mark a kind of project, which a new name should use only for that kind;
+- names too close to confuse with the new one.
+
+Then read the user's naming preferences, if they keep any: `%APPDATA%\agents\NAMING.md` (`~/.config/agents/NAMING.md` outside Windows).
+What the user says now comes first, then that file, then the pattern.
+With neither a pattern nor preferences, use the good practices below; for a personal project, offer a mix of themes and let the choice show the taste.
+
+## 3. What makes a name good
+
+Every name should be:
+
+- easy to type: short, plain letters, no odd spelling;
+- easy to say, and spelled the way it sounds;
+- easy to remember;
+- easy to connect to its purpose, at once or after one sentence;
+- free of conflicts, and of awkward meanings in languages its users speak.
+
+| Kind | Style |
+| --- | --- |
+| Work | Professional and self-explanatory, often two plain words combined, so a colleague can guess the purpose. No jokes, lore or personal themes |
+| Personal | Unique and catchy, built on an iconic word from the user's themes: games, music, films, art or other pop culture. Choose words the general public can say and enjoy without knowing the source |
+
+A theme word must fit the purpose as well as the theme. Use a general word from a work rather than its title, a trademark or a main character's name when the project may be published.
+
+## 4. Ask two other models
+
+Ask both in parallel, once, with the same brief, read-only:
+
+| Provider | Model | Effort |
+| --- | --- | --- |
+| OpenAI | GPT Sol, through Codex | medium |
+| Google | Gemini Neon, through Agy | medium |
+
+Use the latest version of each line. If one is unavailable, go on with the other and say so.
+Write your own ideas before reading theirs.
+
+The brief goes to outside providers, and candidate names go into public searches.
+Describe a work project by its general purpose only: no employer, client, product or internal project names.
+
+```text
+Suggest names. Answer fully in this reply: no plan, no files, no commands, no web search.
+What it is: <purpose, users, where the name is typed or seen>
+Kind: <work or personal, with the style for it>
+Fits beside: <existing names, or the pattern described in general terms>
+Themes and taste: <personal only>
+Already suggested, judge these too: <names>
+Avoid: <taken, confusing or reserved names and endings>
+Wanted: one word of 4 to 10 letters, or two short words combined. Easy to type, say and
+remember, with a purpose people can guess. Use only references you are sure are real, say
+exactly what each refers to, and mark any doubt.
+Return: 1. your 8 best names: name, meaning or reference, why it fits, main risk.
+2. one line on each name already suggested. 3. your top 3 in order.
+```
+
+## 5. Check for conflicts
+
+Take the best six or so, from all sources, and check each one where it would matter:
+
+- the user's own projects, commands and skills;
+- GitHub repositories: `gh api -X GET search/repositories -f q="<name> in:name"`, looking at what the top results do, not only the count;
+- the package registry of its stack, when it will be published;
+- for a skill: `gh api -X GET search/code -f q='"name: <name>" filename:SKILL.md'`;
+- the web: companies, products, and security or slang meanings of the word.
+
+A well-known product, or anything that does the same job, is a serious conflict; a forgotten repository is not.
+Check any lore or foreign word you plan to recommend against a source.
+Finding nothing does not prove a name is free: say where you looked. For a product going public, say that a trademark and domain check is still needed.
+
+## 6. Recommend
+
+Lead with the pick and why, in a sentence or two.
+Then a table of the best five to eight, best first: name, meaning or theme, why it fits, what is against it, conflicts found.
+Give a verdict on each name the user suggested, and name a runner-up.
+End by asking which one to use.
+
+If the user wants another round, use what they liked and rejected; do the thinking yourself, and ask the models again only if the direction has changed.
+
+## 7. After the choice
+
+For something that already has a name, first list everything a rename touches: folders, links, commands, packages, documents, schedules and remotes. Make those changes once the user agrees.
+If the choice showed a lasting preference, offer to add it to the preferences file.

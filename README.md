@@ -59,6 +59,7 @@ Skills follow the shared `SKILL.md` format, so any harness that reads `~/.agents
 | [`architecture`](skills/architecture/SKILL.md) | Finds where a codebase's structure makes changes hard, and helps design module boundaries |
 | [`agent-guidance`](skills/agent-guidance/SKILL.md) | Writes, reviews and refreshes `AGENTS.md`, `CLAUDE.md`, `FLEET.md` and skills |
 | [`reforge`](skills/reforge/SKILL.md) | Turns repeated mistakes, in one project or across several, into checks or clearer guidance; manual invocation only |
+| [`namae`](skills/namae/SKILL.md) | Finds a name that fits the user's other projects, with ideas from two other models and a conflict check; manual invocation only |
 
 Install a skill by copying its folder to `~/.agents/skills/<name>`; a junction from `~/.claude/skills` to that folder lets Claude Code see the same copies.
 Copy again after every change, and keep `agent-tools.ts` with the `windows-agent-tools` skill.

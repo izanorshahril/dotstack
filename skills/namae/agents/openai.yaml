@@ -1,0 +1,5 @@
+interface:
+  display_name: "Namae"
+  short_description: "Find a fitting name without conflicts"
+policy:
+  allow_implicit_invocation: false
