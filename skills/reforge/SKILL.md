@@ -1,10 +1,10 @@
 ---
-name: debrief
+name: reforge
 description: Review past sessions for repeated mistakes and friction, in one project or across several, and turn them into checks or clearer guidance.
 disable-model-invocation: true
 ---
 
-# Debrief
+# Reforge
 
 Change the agent's environment so the same mistake does not come back.
 Propose first; apply only what the user approves, unless the request already says to apply it.
@@ -12,14 +12,14 @@ Finding nothing worth changing is a valid result.
 
 ## 1. Check the last fixes
 
-Read the decision log, `.agents/DEBRIEF.md` in the workspace you run from, if it exists.
+Read the decision log, `.agents/REFORGE.md` in the workspace you run from, if it exists.
 For each applied fix, look for its mistake in sessions and lessons dated after it: gone, still happening, or no chance to happen yet.
-A fix that did not work comes first in this debrief, with a stronger kind of fix from step 4.
+A fix that did not work comes first in the report, with a stronger kind of fix from step 4.
 Do not raise a rejected proposal again without evidence newer than the rejection.
 
 ## 2. Gather evidence
 
-Scope: the sessions or period the user names, else this session. For a debrief across projects, follow "Across projects" below instead of these steps.
+Scope: the sessions or period the user names, else this session. To work across projects, follow "Across projects" below instead of these steps.
 
 1. Read the project's lessons file (`.agents/LESSONS.md`, or the one its `AGENTS.md` names).
 2. Read the sessions. The `handoff` skill lists where each harness keeps them and how to read them safely. If this session was compacted, read its transcript, since the summary drops the struggles.
@@ -89,7 +89,7 @@ Then list lessons and rules that can be retired, and findings you dropped with t
 ## 6. After the user decides
 
 Apply the approved changes, using the `agent-guidance` skill for any guidance file, run the new checks, and update the lessons file.
-Then add one line per decision to `.agents/DEBRIEF.md`, after confirming with `git check-ignore` that it is ignored:
+Then add one line per decision to `.agents/REFORGE.md`, after confirming with `git check-ignore` that it is ignored:
 
 ```text
 <date> | applied or rejected | problem | fix and where, or the reason for rejecting | how to tell it worked
