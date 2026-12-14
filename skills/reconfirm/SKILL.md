@@ -41,6 +41,21 @@ Then ask **at most three questions**, the ones with the largest consequences fir
 - put your recommendation first and give the reason;
 - mark it when it is hard to undo.
 
+When the options differ in several ways that matter, compare them in a table instead of long text; skip it for a simple choice:
+
+| | a. <option> (recommended) | b. <option> |
+| --- | --- | --- |
+| What you get | | |
+| Work to build | Low | Medium - why |
+| Upkeep | | |
+| Could go wrong | | |
+| Hard to undo | | |
+
+Rate each cost Low, Medium or High and give the reason in a few words unless it is Low.
+"Could go wrong" is the worst realistic result: Low is a small annoyance, Medium a failure that gets noticed, High lost data, a security hole or wrong results nobody notices.
+Write "Not checked" instead of guessing Low.
+Leave out rows that are the same for every option, and add no total: one High can matter more than five Lows.
+
 Questions in one round must not depend on each other.
 Use the harness's own question tool when it has one, with the defaults in the message before it; otherwise number the questions and letter the options, so that "1a, 2c" is a full answer.
 

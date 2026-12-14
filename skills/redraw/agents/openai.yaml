@@ -1,0 +1,3 @@
+interface:
+  display_name: "Redraw"
+  short_description: "Show a decision or risk as a visual card"

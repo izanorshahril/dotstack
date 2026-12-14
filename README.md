@@ -60,6 +60,7 @@ Skills follow the shared `SKILL.md` format, so any harness that reads `~/.agents
 | [`agent-guidance`](skills/agent-guidance/SKILL.md) | Writes, reviews and refreshes `AGENTS.md`, `CLAUDE.md`, `FLEET.md` and skills |
 | [`reforge`](skills/reforge/SKILL.md) | Turns repeated mistakes, in one project or across several, into checks or clearer guidance; manual invocation only |
 | [`reconfirm`](skills/reconfirm/SKILL.md) | Settles the decisions only the user can make before work starts: defaults to veto, then at most three questions a round; manual invocation only |
+| [`redraw`](skills/redraw/SKILL.md) | Shows a decision, risk check, process or numbers as one visual card; carries `card.html`, an offline page for decision and risk cards |
 | [`namae`](skills/namae/SKILL.md) | Finds a name that fits the user's other projects, with a conflict check and, if the user agrees, ideas from other models |
 
 Install a skill by copying its folder to `~/.agents/skills/<name>`; a junction from `~/.claude/skills` to that folder lets Claude Code see the same copies.

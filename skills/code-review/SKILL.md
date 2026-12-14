@@ -48,6 +48,20 @@ Order by severity, and report every finding that survives:
 
 `path:line` - what is wrong, the input or state that triggers it, what happens, and the smallest fix.
 
+Then rate the risk of landing the change as it is now, from what you saw rather than from the author's claims:
+
+| Risk | Low | Medium | High |
+| --- | --- | --- | --- |
+| Could go wrong (worst realistic result) | small annoyance | something fails and gets noticed | lost data, a security hole, or wrong results nobody notices |
+| Hard to undo | revert and done | an extra step, such as restoring settings | data rewritten, published or sent out |
+| Not proven | you saw it work for real | only tests passed | nothing shows it works |
+| Private data and access | none touched | saved data or settings | sign-ins, keys, payments or personal data |
+| Changes for users | none, or only a fix | something new they can choose | what they already use behaves differently |
+| New parts | edits familiar code | new code beside the old | a new system or dependency |
+
+Show only the rows that are Medium, High or "Not checked", worst first, each with its reason in a few words, and say that the rest is low.
+Write "Not checked" instead of guessing Low. Give no total: one High can matter more than five Lows.
+
 End with a verdict (ready, ready after fixes, or not ready), what you ran, and what you did not check.
 Leave out lists of what passed.
 If nothing is wrong, say so plainly.
