@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reconfirm"
+  short_description: "Settle key decisions in a short Q&A"
+policy:
+  allow_implicit_invocation: false
