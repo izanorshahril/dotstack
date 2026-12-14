@@ -1,6 +1,6 @@
 ---
 name: namae
-description: Find a name for a project, tool, skill or feature. Learns the naming pattern of the user's existing projects, gathers ideas from two other models in one round, checks for conflicts and recommends one name. Use when the user is looking for a name, wants to rename one of these, or asks what to call it or whether a name is good. Not for variables, functions or files, or for carrying out a rename whose new name is already decided.
+description: Find a name for a project, tool, skill or feature. Learns the naming pattern of the user's existing projects, gathers ideas in one round, from other models too if the user agrees, checks for conflicts and recommends one name. Use when the user is looking for a name, wants to rename one of these, or asks what to call it or whether a name is good. Not for variables, functions or files, or for carrying out a rename whose new name is already decided.
 ---
 
 # Namae
@@ -15,7 +15,7 @@ If you were launched to suggest names, answer the brief directly and start no ot
 ## 1. Know what is being named
 
 Find out what it does, who uses it, where it will be seen and typed, and whether it is work or personal.
-Read this from the request, the project's README or guidance, and where it lives. Ask only when work or personal is unclear, or the purpose is.
+Read this from the request, the project's README or guidance, and where it lives. Ask only when work or personal is unclear, or the purpose is, and put the question about models from step 4 in the same message.
 
 Judge names the user already suggested along with the new ones, fairly.
 
@@ -49,23 +49,32 @@ Every name should be:
 
 A theme word must fit the purpose as well as the theme. Use a general word from a work rather than its title, a trademark or a main character's name when the project may be published.
 
-## 4. Ask two other models
+## 4. Gather ideas
 
-Ask both in parallel, once, with the same brief, read-only:
+Write your own ideas first, at least eight, from different angles: plain words, compounds, and the user's themes for a personal project.
+The model running this skill is enough on its own, whatever its provider or tier; other models only add variety.
+
+### Other models, only if the user agrees
+
+Start no other model until the user says yes: they may have one provider, a small plan or only the lowest tier.
+Agreement is in the request, in the preferences file, or in the answer to one short question that names the models you can reach here and says they use the user's quota.
+If the user says no, does not answer, or no other model can be reached, go on alone without asking again.
 
 | Provider | Model | Effort |
 | --- | --- | --- |
+| Anthropic | Claude Opus, as a Claude subagent or through Claude Code | medium |
 | OpenAI | GPT Sol, through Codex | medium |
 | Google | Gemini Neon, through Agy | medium |
 
-Use the latest version of each line. If one is unavailable, go on with the other and say so.
-Write your own ideas before reading theirs.
+Skip the row of the provider you are running on, since your own ideas fill that seat, and ask the others that the user allowed.
+Use the latest version of each line the user's plan includes, or the smaller model they name; never move up a tier.
+Ask them in parallel, once, with the same brief, read-only and with no agents of their own. If one fails, go on without it and say so.
 
-The brief goes to outside providers, and candidate names go into public searches.
+The brief goes to those providers, and candidate names go into public searches in step 5.
 Describe a work project by its general purpose only: no employer, client, product or internal project names.
 
 ```text
-Suggest names. Answer fully in this reply: no plan, no files, no commands, no web search.
+Suggest names. Answer fully in this reply: no plan, no files, no commands, no agents, no web search.
 What it is: <purpose, users, where the name is typed or seen>
 Kind: <work or personal, with the style for it>
 Fits beside: <existing names, or the pattern described in general terms>
@@ -81,7 +90,7 @@ Return: 1. your 8 best names: name, meaning or reference, why it fits, main risk
 
 ## 5. Check for conflicts
 
-Take the best six or so, from all sources, and check each one where it would matter:
+Take the best six or so and check each one where it would matter, with the tools you have:
 
 - the user's own projects, commands and skills;
 - GitHub repositories: `gh api -X GET search/repositories -f q="<name> in:name"`, looking at what the top results do, not only the count;
@@ -91,7 +100,7 @@ Take the best six or so, from all sources, and check each one where it would mat
 
 A well-known product, or anything that does the same job, is a serious conflict; a forgotten repository is not.
 Check any lore or foreign word you plan to recommend against a source.
-Finding nothing does not prove a name is free: say where you looked. For a product going public, say that a trademark and domain check is still needed.
+Finding nothing does not prove a name is free: say where you looked, and what you could not check. For a product going public, say that a trademark and domain check is still needed.
 
 ## 6. Recommend
 
@@ -100,9 +109,9 @@ Then a table of the best five to eight, best first: name, meaning or theme, why 
 Give a verdict on each name the user suggested, and name a runner-up.
 End by asking which one to use.
 
-If the user wants another round, use what they liked and rejected; do the thinking yourself, and ask the models again only if the direction has changed.
+If the user wants another round, use what they liked and rejected; do the thinking yourself, and ask other models again only if the direction has changed and the user agrees.
 
 ## 7. After the choice
 
 For something that already has a name, first list everything a rename touches: folders, links, commands, packages, documents, schedules and remotes. Make those changes once the user agrees.
-If the choice showed a lasting preference, offer to add it to the preferences file.
+If the choice showed a lasting preference, offer to add it to the preferences file. The same goes for a standing yes or no to other models.
