@@ -1,7 +1,6 @@
 ---
 name: namae
-description: Find a name for a project, tool, skill or feature. Learns the naming pattern of the user's existing projects, gathers ideas from two other models in one round, checks for conflicts and recommends one name.
-disable-model-invocation: true
+description: Find a name for a project, tool, skill or feature. Learns the naming pattern of the user's existing projects, gathers ideas from two other models in one round, checks for conflicts and recommends one name. Use when the user is looking for a name, wants to rename one of these, or asks what to call it or whether a name is good. Not for variables, functions or files, or for carrying out a rename whose new name is already decided.
 ---
 
 # Namae
