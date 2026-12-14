@@ -11,6 +11,7 @@
 - Exact-pin new dependencies and tools; install with `--ignore-scripts` unless the lifecycle scripts are reviewed and needed.
 - Reproduce a reported bug before fixing it.
 - Before delegating to a subagent, session or other harness, pick its model and effort from `%APPDATA%\agents\FLEET.md`, unless a skill names its own, and name both in the brief.
+- From Claude Code, launch Codex and Agy only through the harness-seer `run` tool, which bounds what they can touch, unless I ask otherwise.
 
 ## Safety
 
@@ -22,7 +23,8 @@
 ## Lessons
 
 - When the user corrects you, or a workaround fixes a failure, append one dated line to the project's lessons file at that moment: `.agents/LESSONS.md` unless its AGENTS.md names another. Before the first write, confirm with `git check-ignore` that it is ignored; if not, ask the user. Compaction summaries drop corrections, so never save them for the end.
-- When a lesson repeats, propose moving it into the project's AGENTS.md, or better into a check; change AGENTS.md only on the user's yes.
+- When a lesson repeats, propose moving it into AGENTS.md, or better into a check; change AGENTS.md only on the user's yes.
+- Pick its scope by asking whether it would hold in an empty new project. If so, propose it for the global AGENTS.md, a skill or a shared check, without project names, designs or paths. If not, or if unsure, keep it in that project's AGENTS.md, docs or tests.
 - After a compaction summary or a restart, read that lessons file and the project's current-state notes before acting.
 
 ## Output
