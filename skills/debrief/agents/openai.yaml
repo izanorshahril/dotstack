@@ -1,5 +1,5 @@
 interface:
-  display_name: "Retro"
+  display_name: "Debrief"
   short_description: "Turn repeated mistakes into checks"
 policy:
   allow_implicit_invocation: false
