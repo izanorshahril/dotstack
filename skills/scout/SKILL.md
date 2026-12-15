@@ -17,7 +17,7 @@ If you were launched as a scout, do the reading yourself now, follow the brief, 
 | --- | --- | --- | --- |
 | Anthropic | Claude Haiku | xhigh | Claude subagent |
 | OpenAI | GPT Luna (`gpt-6-luna`) | xhigh | Codex, read-only |
-| Google | Gemini Hydrogen (`gemini-4-hydrogen-xhigh`) | xhigh, part of the model id | Agy, plan mode |
+| Google | Gemini Hydrogen (`gemini-4-hydrogen-high`) | high, part of the model id; xhigh is less predictable | Agy, plan mode |
 
 Use the latest version of each line, and set model and effort explicitly.
 If one is unavailable or out of quota, go on with the other two and say so; never replace it with a larger model.
