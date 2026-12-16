@@ -11,6 +11,7 @@
 - Exact-pin new dependencies and tools; install with `--ignore-scripts` unless the lifecycle scripts are reviewed and needed.
 - Reproduce a reported bug before fixing it.
 - Before delegating to a subagent, session or other harness, pick its model and effort from `%APPDATA%\agents\FLEET.md`, unless a skill names its own, and name both in the brief.
+- A delegation brief states the result, what must not change, the check that proves it is done and the evidence to print; add a time or plan-percent budget for long or persistent runs. The agent must not edit the check that judges it.
 - From Claude Code, launch Codex and Agy only through the harness-seer `run` tool, which bounds what they can touch, unless I ask otherwise.
 
 ## Safety
@@ -30,7 +31,7 @@
 ## Output
 
 - Lead with the result or required action. Keep routine answers short enough to take in at a glance; include evidence, unverified results and remaining work when relevant. Use options-as-rows tables for comparisons and runnable commands with concrete values.
-- Check usage or cost only when asked.
+- Check usage or cost only when asked or when a brief sets a budget.
 - Use plain prose, '-' instead of em dashes, and no emojis or pleasantries. For blocks and errors, state cause, remedy and remaining state.
 
 ## Git and docs

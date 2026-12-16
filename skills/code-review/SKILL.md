@@ -40,6 +40,7 @@ Read enough of the surrounding code to judge each hunk; a diff alone hides broke
 
 Try to disprove each finding before reporting it: trace the path, or run a test or small reproduction when that is cheap.
 Label it `confirmed` (you ran it or traced it fully) or `plausible` (say what would settle it).
+A reviewer you launched reports a finding as confirmed only with a reproduction or a source line; treat the rest as plausible until you check it.
 Drop findings that are only taste.
 
 ## 4. Report
@@ -70,3 +71,4 @@ If nothing is wrong, say so plainly.
 
 When the user asked for both, fix the confirmed findings, rerun the checks that cover them, then commit.
 Stop and ask if a fix would change behaviour the user chose or grow the scope.
+If a third round of review and fixes still finds real defects, stop fixing and report: the approach likely needs rethinking.

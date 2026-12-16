@@ -8,7 +8,7 @@ Model and effort per role, read when delegating. Reviewed 2026-12-15.
 | Escalation | Fable 5.2 medium; GPT 6.3 Astra medium for an extra review or a stuck fix | Where Opus high or Sol falls short, such as a council score that will not move after fixes |
 | Council | `high-council` skill, or `xhigh-council` only when the user names it | Hard-to-reverse decisions |
 | Worker | Opus 5.5 medium; GPT 6.2 Sol medium or Gemini 4 Neon medium for well-scoped parallel tasks | Implementation with its own pass/fail check |
-| Review | GPT 6.2 Sol high; Gemini 4 Neon high second, claims checked against source | Fresh-context review of work it did not write |
+| Review | GPT 6.2 Sol high; Gemini 4 Neon high second, claims checked against source | Fresh-context review of work it did not write; findings reproduced or tied to a source line, at most three fix rounds |
 | Exploration and research | The `scout` skill's seats (Haiku 5.5, GPT 6 Luna, Gemini 4 Hydrogen), one alone for a single lookup; Hydrogen high at most | Search, summaries, web research |
 | Image | Codex or Agy built-in image tool, no API key; have Agy copy output into the project | Image generation; build video and audio with code through a skill |
 

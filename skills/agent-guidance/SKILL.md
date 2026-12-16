@@ -23,6 +23,7 @@ A review request gets recommendations; edit when the user asks for changes, and 
 - Write what the agent cannot find by looking: unwritten conventions, reasons, traps. Point to files and commands for the rest.
 - State the behaviour wanted, with its reason when the reason is not obvious. Keep "never" for real limits.
 - Use plain, specific words. Emphasis, capitals and "be thorough" do not help current models; a checkable finish line does.
+- For a loop with a measurable result, use the harness's goal mode (`/goal` in Claude Code): state the goal, what must not change, that the check itself stays untouched, the evidence to print each round, and a turn limit.
 - Describe the goal of an output rather than a word or item limit.
 - Say each thing once. When two files disagree, find out which is right before editing either.
 - Leave out history, dates and incident stories; Git keeps them.
