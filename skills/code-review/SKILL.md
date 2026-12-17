@@ -47,7 +47,7 @@ Drop findings that are only taste.
 
 Order by severity, and report every finding that survives:
 
-`path:line` - what is wrong, the input or state that triggers it, what happens, and the smallest fix.
+`path:line` - what is wrong, the input or state that triggers it, what happens and how much it matters, the smallest fix, and a test that would fail without it.
 
 Then rate the risk of landing the change as it is now, from what you saw rather than from the author's claims:
 
@@ -69,6 +69,7 @@ If nothing is wrong, say so plainly.
 
 ## Review, then commit
 
-When the user asked for both, fix the confirmed findings, rerun the checks that cover them, then commit.
+When the user asked for both, fix the confirmed findings, add the tests they name, rerun the checks that cover them, then commit.
+A second round reviews only what the fixes changed, looks for the same bug elsewhere in the change, and checks that each original symptom is gone.
 Stop and ask if a fix would change behaviour the user chose or grow the scope.
 If a third round of review and fixes still finds real defects, stop fixing and report: the approach likely needs rethinking.
