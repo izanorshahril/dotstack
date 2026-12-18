@@ -4,7 +4,7 @@ Model and effort per role, read when delegating. Reviewed 2026-12-15.
 
 | Role | Model and effort | Use for |
 | --- | --- | --- |
-| Lead | Opus 5.5 medium, high when needed | Plans, delegates, edits, judges results |
+| Lead | Opus 5.5 medium; high only when medium still misreads the request, never for size or difficulty alone | Plans, delegates, edits, judges results |
 | Escalation | Fable 5.2 medium; GPT 6.3 Astra medium for an extra review or a stuck fix | Where Opus high or Sol falls short, such as a council score that will not move after fixes |
 | Council | `high-council` skill, or `xhigh-council` only when the user names it | Hard-to-reverse decisions |
 | Worker | Opus 5.5 medium; GPT 6.2 Sol medium or Gemini 4 Neon medium for well-scoped parallel tasks | Implementation with its own pass/fail check; Neon also for long performance hunts against a benchmark |
