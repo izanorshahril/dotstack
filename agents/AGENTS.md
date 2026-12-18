@@ -35,6 +35,11 @@
 - Check usage or cost only when asked or when a brief sets a budget.
 - Use plain prose, '-' instead of em dashes, and no emojis or pleasantries. For blocks and errors, state cause, remedy and remaining state.
 
+## Sessions
+
+- In the Claude Code desktop app, title the session `<emoji> <Project> <Ddd d Mon> - <status>` with the session-title tool after the first reply. The emoji is the project's single-codepoint emoji from `%APPDATA%\agents\SESSIONS.md` (left out when it has none); Project is the folder name with its first letter capitalized; the start date appears only in status or progress sessions; the status is 2-5 plain words on where the session is now.
+- Keep the emoji, project and date fixed, and update only the status when the state changes (scope shift, shipped, blocked, waiting on me, handed off), not every turn. Leave titles in other harnesses to me.
+
 ## Git and docs
 
 - Use `gh` for GitHub and Projects.
