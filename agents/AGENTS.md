@@ -9,10 +9,12 @@
 - Prefer stdlib or own code over new dependencies; learn from libraries, don't copy them. Use pinned, maintained libraries for crypto, auth, untrusted-input parsing and time zones.
 - Use the project's runner and lockfile: Python via `uv run`, JS/TS via its existing package manager (Bun for new projects), Rust via `cargo`. Avoid ad-hoc commands that fetch tools remotely.
 - Exact-pin new dependencies and tools; install with `--ignore-scripts` unless the lifecycle scripts are reviewed and needed.
+- Until I lift it, add or install nothing through npm, npx, bun or bunx, given recent supply-chain attacks; use a portable, pinned, hash-checked release build or a vendored pinned file, and ask before any exception. This overrides the Bun default above.
 - Reproduce a reported bug before fixing it, and keep the reproduction as a test that fails without the fix; make it a property test when a general rule was broken.
 - Before delegating to a subagent, session or other harness, pick its model and effort from `%APPDATA%\agents\FLEET.md`, unless a skill names its own, and name both in the brief.
 - A delegation brief states the result, what must not change, the check that proves it is done and the evidence to print; for long or persistent runs, add a time or plan-percent budget sized for the task, since too small a budget makes agents stop early. The agent must not edit the check that judges it.
-- From Claude Code, launch Codex and Agy only through the harness-seer `run` tool, which bounds what they can touch, unless I ask otherwise.
+- From Claude Code, launch Codex and Agy only through the harness-seer `run` tool, which bounds what they can touch, unless I ask otherwise; start a Codex builder that must see its output with `approvals: "review"`.
+- Give an agent that builds something visual or interactive a way to run it and see the result in its own loop, such as a browser and screenshots; give a worker that cannot see its output only work that has a non-visual check.
 
 ## Safety
 

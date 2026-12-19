@@ -34,6 +34,7 @@ A review request gets recommendations; edit when the user asks for changes, and 
 - The description decides when a skill loads, and it costs context in every session: say what it does and when to use it, one trigger per case.
 - Set `disable-model-invocation: true`, plus `policy.allow_implicit_invocation: false` in `agents/openai.yaml` for Codex, when only the user should start it.
 - Say what to do when the agent was itself launched to do the job, so it does not delegate again.
+- Write skills to run in every harness: when a step needs a tool only one harness has (an artifact, preview or widget tool), give the fallback for the others in the same line.
 - Put long reference in a file beside `SKILL.md`, and say when to read it.
 - Use no personal paths, names or data in a skill that is published.
 
@@ -46,7 +47,7 @@ A review request gets recommendations; edit when the user asks for changes, and 
   ```
 
   If a harness is missing, compare the contents first and merge any difference, then back up and relink.
-- **Skills:** one folder, `~/.agents/skills`. A harness that does not read it gets a junction per skill, never a copy.
+- **Skills:** one folder, `~/.agents/skills`. Codex reads it directly; Agy reads it through an entry in `~/.gemini/config/skills.json`; Claude Code through a junction. A project's own skills go in its `.agents/skills`, which Codex and Agy read; Claude Code needs `.claude/skills` as well. Codex and Agy do not follow junctions, so the real folder goes under `.agents/skills` and Claude Code gets the junction. Never copy.
 - **Mirror:** if a repository keeps a copy of these files, update it in the same task and compare hashes.
 
 ## Refresh after a release
