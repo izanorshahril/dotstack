@@ -18,17 +18,44 @@ One instruction file serves every harness.
 
 | File | Role |
 | --- | --- |
-| [`AGENTS.md`](agents/AGENTS.md) | Preferences a model cannot infer: work style, safety, lessons, output, Git and docs |
+| [`AGENTS.md`](agents/AGENTS.md) | Preferences a model cannot infer: work style, safety, lessons, output, Git and docs. Names no model, harness, project or computer |
 | [`FLEET.md`](agents/FLEET.md) | Model and effort per role (lead, worker, review, exploration, research), read before delegating; skills that name their own models override it |
 | [`WINDOWS-TOOLS.md`](agents/WINDOWS-TOOLS.md) | Full reference for the `windows-agent-tools` helper |
 
 Keep `AGENTS.md` short and general; task-specific procedures belong in skills.
 `FLEET.md` is a plain copy, not hard-linked.
 
-Hard links break when an editor saves by replacing the file, so check the link count after edits:
+Rules for one computer go in an optional `AGENTS.local.md` beside the live `AGENTS.md`: which harnesses it has, how they may start each other, default tools.
+It is private and has no copy here.
+Start it with this frontmatter and hard-link it to the paths below; Codex loads only one global file, so `AGENTS.md` tells it to read this one.
+
+```yaml
+---
+applyTo: "**"
+trigger: always_on
+---
+```
+
+| Harness | Shared `AGENTS.md` | `AGENTS.local.md` |
+| --- | --- | --- |
+| GitHub Copilot CLI and VS Code | `~/.copilot/copilot-instructions.md` | `~/.copilot/instructions/local.instructions.md` |
+| Claude Code | `~/.claude/CLAUDE.md` | `~/.claude/rules/local.md` |
+| Antigravity | `~/.gemini/GEMINI.md` | `~/.gemini/config/rules/local.md` |
+| Codex | `~/.codex/AGENTS.md` | read on request from `AGENTS.md` |
+
+On a computer that only has Copilot, one copy is enough; run this from a clone of this repository after backing up any file already there:
 
 ```powershell
-fsutil hardlink list "$env:APPDATA\agents\AGENTS.md"
+New-Item -ItemType Directory -Force "$HOME\.copilot" | Out-Null; Copy-Item agents\AGENTS.md "$HOME\.copilot\copilot-instructions.md"
+```
+
+`copilot instruction list` shows what Copilot CLI loads.
+Leave `FLEET.md` out there unless you rewrite it for the models that computer has; without it, agents use the harness's default model.
+
+Hard links break when an editor saves by replacing the file, so check the link count after edits, from a linked path outside AppData:
+
+```powershell
+fsutil hardlink list "$HOME\.agents\AGENTS.md"
 ```
 
 Sync the mirror, then confirm it matches:
