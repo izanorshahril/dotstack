@@ -2,7 +2,7 @@
 
 These rules hold for every agent, model, project and computer.
 
-What is true of only one computer is in `LOCAL.md` in the agents folder: `%APPDATA%\agents` on Windows, `~/.config/agents` elsewhere.
+What is true of only one computer is in `AGENTS.local.md` in the agents folder: `%APPDATA%\agents` on Windows, `~/.config/agents` elsewhere.
 If that file exists and is not already in your context, read it before you start, unless another agent launched you.
 It adds to these rules and never loosens the Safety section.
 
@@ -39,7 +39,7 @@ It adds to these rules and never loosens the Safety section.
 - Give the brief to an agent that knows nothing of this chat: the result, what must not change, the check that proves it is done and the evidence to print; for long runs, add a time or usage budget sized for the task, since too small a budget makes agents stop early. The agent must not edit the check that judges it.
 - Give an agent that builds something visual or interactive a way to run it and see the result in its own loop. Give a worker that cannot see its output only work with a non-visual check.
 - The lead owns the result: it checks a worker's claims against the source and guides smaller models closely.
-- Use your harness's own agents for its own models. Start another harness only the way `LOCAL.md` says, or when I ask.
+- Use your harness's own agents for its own models. Start another harness only the way `AGENTS.local.md` says, or when I ask.
 
 ## Skills
 
