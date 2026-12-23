@@ -12,7 +12,8 @@ A review request gets recommendations; edit when the user asks for changes, and 
 
 | Content | Home |
 | --- | --- |
-| Preferences and limits that hold in every project | Global `AGENTS.md` |
+| Preferences and limits that hold for every agent, model, project and computer | Global `AGENTS.md`; name no model, harness, project or personal path in it |
+| Rules for one computer: its harnesses, launchers and default tools | `AGENTS.local.md` beside the global file; private, never in a repository |
 | Facts, commands and rules of one project | That project's `AGENTS.md`; its `CLAUDE.md` only imports it with `@AGENTS.md` |
 | Model and effort per role | `FLEET.md`, never in a skill unless the skill is about specific models |
 | A procedure needed only sometimes | A skill |
@@ -34,6 +35,7 @@ A review request gets recommendations; edit when the user asks for changes, and 
 - The description decides when a skill loads, and it costs context in every session: say what it does and when to use it, one trigger per case.
 - Set `disable-model-invocation: true`, plus `policy.allow_implicit_invocation: false` in `agents/openai.yaml` for Codex, when only the user should start it.
 - Say what to do when the agent was itself launched to do the job, so it does not delegate again.
+- Write skills to run in every harness: when a step needs a tool only one harness has (an artifact, preview or widget tool), give the fallback for the others in the same line.
 - Put long reference in a file beside `SKILL.md`, and say when to read it.
 - Use no personal paths, names or data in a skill that is published.
 
@@ -42,11 +44,14 @@ A review request gets recommendations; edit when the user asks for changes, and 
 - **Global instructions:** one file, `%APPDATA%\agents\AGENTS.md`, hard-linked to each harness's own path. An editor that saves by replacing the file breaks the link without warning, so write in place and check after every edit:
 
   ```powershell
-  fsutil hardlink list "$env:APPDATA\agents\AGENTS.md"
+  fsutil hardlink list "$HOME\.agents\AGENTS.md"
   ```
 
+  Give it a linked path outside AppData, since a packaged app can fail on one inside it.
+
   If a harness is missing, compare the contents first and merge any difference, then back up and relink.
-- **Skills:** one folder, `~/.agents/skills`. A harness that does not read it gets a junction per skill, never a copy.
+- **This computer:** `%APPDATA%\agents\AGENTS.local.md`, optional, hard-linked to `~/.claude/rules/local.md`, `~/.copilot/instructions/local.instructions.md` and `~/.gemini/config/rules/local.md`. Its frontmatter makes it always active in Copilot (`applyTo`) and Antigravity (`trigger`). Codex loads only one global file, so the opening lines of `AGENTS.md` tell it to read this one; keep them.
+- **Skills:** one folder, `~/.agents/skills`. Codex reads it directly; Agy reads it through an entry in `~/.gemini/config/skills.json`; Claude Code through a junction. A project's own skills go in its `.agents/skills`, which Codex and Agy read; Claude Code needs `.claude/skills` as well. Codex and Agy do not follow junctions, so the real folder goes under `.agents/skills` and Claude Code gets the junction. Never copy.
 - **Mirror:** if a repository keeps a copy of these files, update it in the same task and compare hashes.
 
 ## Refresh after a release
