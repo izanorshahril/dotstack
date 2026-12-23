@@ -13,12 +13,12 @@ You are the lead: you brief the seats, check their findings against the source, 
 | Provider | Default seat |
 | --- | --- |
 | Anthropic | Claude Opus |
-| OpenAI | GPT Sol |
+| OpenAI | GPT Astra |
 | Google | Gemini Neon |
 
 Only seats the user names in the request replace these; model lists elsewhere, such as a fleet or role file, do not.
 Use the latest version of each default the harness offers.
-If a seat's model is unavailable or out of quota, use another version of the same model line (for example a newer or older GPT Sol), never a model from a higher or lower line; if none is available, or the provider is unreachable, run without that seat.
+If a seat's model is unavailable or out of quota, use another version of the same model line (for example a newer or older GPT Astra), never a model from a higher or lower line; if none is available, or the provider is unreachable, run without that seat.
 Report every substitution or missing seat.
 
 ## Prepare
@@ -59,6 +59,6 @@ Rounds: 2
 | Seat | Round 1 | Round 2 |
 | --- | --- | --- |
 | Claude Opus | 5/10 | 6/10 |
-| GPT Sol | 6/10 | 7/10 |
+| GPT Astra | 6/10 | 7/10 |
 | Gemini Neon | 5/10 | 6/10 |
 ```

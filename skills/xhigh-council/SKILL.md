@@ -24,7 +24,7 @@ Where a harness caps a seat's model below xhigh, run it at the highest effort th
 ## Fallback
 
 - If a seat's model is unavailable or out of quota, use another version of the same model line first.
-- If none is available, drop one tier to the provider's [high-council](../high-council/SKILL.md) seat (Claude Opus, GPT Sol or Gemini Neon), still at xhigh, or at high where xhigh is not offered.
+- If none is available, drop one tier to the provider's [high-council](../high-council/SKILL.md) seat (Claude Opus, GPT Astra or Gemini Neon), still at xhigh, or at high where xhigh is not offered.
 - If that tier is missing too, run without the seat; never drop two tiers.
 - Report every substitution, lowered effort and missing seat before the findings.
 

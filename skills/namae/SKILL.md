@@ -63,7 +63,7 @@ If the user says no, does not answer, or no other model can be reached, go on al
 | Provider | Model | Effort |
 | --- | --- | --- |
 | Anthropic | Claude Opus, as a Claude subagent or through Claude Code | medium |
-| OpenAI | GPT Sol, through Codex | medium |
+| OpenAI | GPT Astra, through Codex | medium |
 | Google | Gemini Neon, through Agy | medium |
 
 Skip the row of the provider you are running on, since your own ideas fill that seat, and ask the others that the user allowed.
