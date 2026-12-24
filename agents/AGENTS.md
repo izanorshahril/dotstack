@@ -30,8 +30,9 @@ It adds to these rules and never loosens the Safety section.
 ## Context
 
 - Search first, then read the matching range. Count or list before printing, cap output, and write bulky output to a file.
-- Wait for a build or test with one long wait, not repeated short polls.
-- Every call re-sends the whole context. When a milestone is done and the session has grown long, save a handoff and recommend a fresh session.
+- Wait for a build, a test or a whole batch of runs with one long wait, not repeated short polls or a reply per run.
+- Every call re-sends the whole context: combine independent calls and commands in one step.
+- Recommend a fresh session when I bring an unrelated task, or when a milestone is done and the session has grown long; save a handoff first.
 
 ## Fleet
 

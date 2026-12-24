@@ -15,9 +15,9 @@ If you were launched as a scout, do the reading yourself now, follow the brief, 
 
 | Provider | Model | Effort | Launch |
 | --- | --- | --- | --- |
-| Anthropic | Claude Haiku | xhigh | Claude subagent |
+| Anthropic | Claude Haiku | medium; high when a miss would be costly, xhigh when time does not matter | Claude subagent |
 | OpenAI | GPT Luna (`gpt-6-luna`) | xhigh | Codex, read-only |
-| Google | Gemini Helium (`gemini-helium-medium`) | medium, part of the model id; for more depth use Neon medium, not a higher Helium | Agy, plan mode |
+| Google | Gemini Helium (`gemini-helium-medium`, `gemini-helium-high`) | medium; high when a miss would be costly; the effort is part of the model id | Agy, plan mode |
 
 Use the latest version of each line, and set model and effort explicitly.
 If one is unavailable or out of quota, go on with the other two and say so; never replace it with a larger model.
