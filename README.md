@@ -80,6 +80,9 @@ Skills follow the shared `SKILL.md` format, so any harness that reads `~/.agents
 | [`handoff`](skills/handoff/SKILL.md) | Writes a handoff file into the repo, rebuilds state from the last Claude Code, Codex or Antigravity session, or explains what happened in one |
 | [`release`](skills/release/SKILL.md) | Semver bump, tag, build and GitHub release with downloadable assets, as a preview or full release; runs only when asked |
 | [`code-review`](skills/code-review/SKILL.md) | Reviews a change for defects, for what it can damage or expose, and against its spec and the repo's rules |
+| [`remedy`](skills/remedy/SKILL.md) | Reviews a change once at medium effort, confirms the findings and fixes them while the reviewer's cache is warm |
+| [`reckon`](skills/reckon/SKILL.md) | Settles many small judgements with the cheapest judge that is right: code, a decision model, then a stronger one; carries `reckon.py` |
+| [`ration`](skills/ration/SKILL.md) | Decides which agent does which piece of work by the plan usage each has left; carries `ration.py` |
 | [`research`](skills/research/SKILL.md) | Answers a question from primary sources, or reports what people said about a topic recently |
 | [`scout`](skills/scout/SKILL.md) | Sends three small models from three providers over the same docs, code, pages or images, then merges and verifies their lists |
 | [`diagnose`](skills/diagnose/SKILL.md) | Finds the root cause of a bug, failure, hang or slowdown by reproducing it first |

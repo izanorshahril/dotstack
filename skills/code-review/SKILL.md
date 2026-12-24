@@ -7,6 +7,7 @@ description: Review a change for real defects, against what was asked and the re
 
 Find what is wrong with a change before it lands.
 A review reports; it edits or commits only when the user asked for that too.
+To review and fix in one go, use the `remedy` skill if it is installed.
 
 ## Who reviews
 
